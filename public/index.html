@@ -206,6 +206,14 @@
           <div><code>.env</code><span>Commit only after its secret values are encrypted.</span></div>
           <div class="private-file"><code>.env.keys</code><span>Private decryption keys. Keep this file out of Git.</span></div>
         </div>
+        <div class="guide-callout warning">
+          <strong>Commit and push are up to you.</strong>
+          <span>This app never runs Git. Once the seal shows every value encrypted, stage, commit, and push the file yourself.</span>
+        </div>
+        <div class="guide-callout warning">
+          <strong>Decrypt writes plaintext to disk.</strong>
+          <span>Values stay plaintext until you encrypt the file again. Never commit while a file is decrypted.</span>
+        </div>
       </section>
 
       <section class="guide-section" id="guide-panel-ship" role="tabpanel" aria-labelledby="guide-tab-ship" hidden>
